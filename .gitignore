@@ -1,0 +1,28 @@
+# --- runtime / user-specific ---
+logs/
+lora_state.json
+h3_network.json
+panel.log
+
+# --- python ---
+.venv-api/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# --- ComfyUI / models (never commit) ---
+ComfyUI_windows_portable/
+models/
+out/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+
+# --- OS / editor ---
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+*.swp

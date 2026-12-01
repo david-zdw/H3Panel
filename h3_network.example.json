@@ -1,0 +1,6 @@
+{
+  "_comment": "复制为 h3_network.json 后修改。bind = H3 API 监听地址；comfy_bind = ComfyUI 监听地址；api_key 为空表示不鉴权。",
+  "bind": "127.0.0.1",
+  "comfy_bind": "127.0.0.1",
+  "api_key": ""
+}
